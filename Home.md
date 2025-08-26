@@ -1,5 +1,3 @@
-# Home
-
 ## What is Flyy.js?
 
 Flyy.js is a tiny (zero dependencies!) JavaScript library that supercharges how you work with data. Think of it as upgraded versions of plain objects `{}` and arrays `[]` – but smarter, safer, and chainable (meaning you can do multiple operations in one smooth line of code).
